@@ -9,7 +9,7 @@ trap 'rm -rf "$tmp"' EXIT
 
 fetch_packages() {
   local deb_arch="$1"
-  curl -fsSL "$repo/dists/stable/main/binary-$deb_arch/Packages" > "$tmp/Packages.$deb_arch"
+  curl -fsSL4 "$repo/dists/stable/main/binary-$deb_arch/Packages" > "$tmp/Packages.$deb_arch"
 }
 
 latest_field() {
