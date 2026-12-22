@@ -59,11 +59,11 @@
   sources = {
     x86_64-linux = {
       debArch = "amd64";
-      hash = "sha256-i2Fb7nNWBjZIq8yvjoITv9C+oJX1f7JUFdCrIHozOuM=";
+      hash = "sha256-4W42fbkU4pdvYxxobY+usFcvwfeDgtEPM1Jog3MMbbo=";
     };
     aarch64-linux = {
       debArch = "arm64";
-      hash = "sha256-e/auSQwSL0HR7lp699TANeh8RO6+NGuquOGbwhUxlMA=";
+      hash = "sha256-a8hj212gZk/rOBHifQSpr+auYX0+11FrCS13O8fUSsc=";
     };
   };
 
@@ -132,7 +132,7 @@
 in
   stdenv.mkDerivation (finalAttrs: {
     pname = "claude-desktop";
-    version = "19.9903.1";
+    version = "19.39161.7";
 
     src = fetchurl {
       url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_${finalAttrs.version}_${source.debArch}.deb";
